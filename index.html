@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><title>Jamisson Fowler Personal Alerts: SMS sign-up</title><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.55;color:#1a1a1a}h1{font-size:1.7rem}h2{font-size:1.15rem;margin-top:1.8em}nav a{margin-right:16px}label{display:block;margin:12px 0}input[type=tel],input[type=text]{padding:8px;width:260px;font-size:1rem}button{padding:10px 18px;font-size:1rem}.box{border:1px solid #ccc;border-radius:8px;padding:18px;margin:20px 0}footer{margin-top:40px;font-size:.9rem;color:#555}</style></head><body>
+<nav><a href="index.html">Sign up</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></nav>
+<h1>Jamisson Fowler Personal Alerts</h1>
+<p>This is a private text alert service operated by Jamisson Fowler, an individual. It sends automated operational alerts from Jamisson Fowler's own project-tracking software to his own mobile phone, for example when a task is updated, a deadline is close, or something needs his attention.</p>
+<p><strong>The only enrolled recipient is Jamisson Fowler.</strong> The service is not offered to customers or the public and sends no marketing messages.</p>
+<h2>SMS sign-up</h2>
+<div class="box">
+<form id="optin" onsubmit="event.preventDefault();document.getElementById('done').hidden=false;">
+<label>Name<br><input type="text" name="name" required></label>
+<label>Mobile phone number<br><input type="tel" name="phone" required></label>
+<label><input type="checkbox" name="consent" required> I agree to receive automated operational alert text messages from Jamisson Fowler Personal Alerts at the number above. Message frequency varies, up to about 10 messages per day. Message and data rates may apply. Reply STOP to cancel, HELP for help. Consent is not a condition of any purchase. See the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.</label>
+<button type="submit">Sign up for text alerts</button>
+</form>
+<p id="done" hidden><strong>Thank you.</strong> Enrollment is limited to the service owner. Requests are reviewed by Jamisson Fowler, and a number is enrolled only after the owner confirms it is his own. No information from this form is stored by this page.</p>
+</div>
+<p>We do not sell or share your SMS opt-in data or personal information with third parties for marketing purposes.</p>
+<footer>Jamisson Fowler Personal Alerts is operated by Jamisson Fowler, an individual. Questions: open an issue at <a href="https://github.com/jfowlersenza/personal-alerts/issues">github.com/jfowlersenza/personal-alerts</a>.</footer></body></html>
